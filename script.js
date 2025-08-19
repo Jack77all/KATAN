@@ -1,5 +1,5 @@
 // Inserisci qui il tuo URL Google Apps Script
-const sheetURL = "https://script.google.com/macros/s/AKfycbzA7PLEXs2L7rWJSypt0AxsjS2m1PkGDHY5UkszLYnp4U9_VNP-UNahjoax71LK5pJCzg/exec";
+const sheetURL = "https://script.google.com/macros/s/AKfycbzVeMTYp2ks9bX4s5TezneHIRc145-9KooVVc9H_h5Qc6CK9f59D0z89rcSpNZR53AvYw/exec";
 
 // Invio dati a Google Sheet
 document.getElementById('resultForm').addEventListener('submit', function(e) {
