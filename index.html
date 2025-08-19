@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Torneo Katan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Classifica Torneo Katan</h1>
+
+  <!-- Form per inserire i risultati -->
+  <form id="resultForm">
+    <label for="playerName">Giocatore:</label>
+    <input type="text" id="playerName" required>
+
+    <label for="points">Punti:</label>
+    <input type="number" id="points" required>
+
+    <label for="matchDate">Data:</label>
+    <input type="date" id="matchDate" required>
+
+    <label for="victory">Vittoria:</label>
+    <select id="victory">
+      <option value="1">Sì</option>
+      <option value="0">No</option>
+    </select>
+
+    <button type="submit">Salva Risultato</button>
+  </form>
+
+  <!-- Tabella Classifica -->
+  <h2>Classifica</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Nome</th>
+        <th>Punti Totali</th>
+        <th>Partite</th>
+        <th>Vittorie</th>
+      </tr>
+    </thead>
+    <tbody id="leaderboard"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
